@@ -1,16 +1,56 @@
-# React + Vite
+# 🌐 Abeera Ejaz — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![Portfolio Status](https://img.shields.io/badge/Status-Live-success?style=flat-square)
+![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)
+![Tailwind](https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=flat-square&logo=tailwindcss)
+![Vite](https://img.shields.io/badge/Vite-Build-646CFF?style=flat-square&logo=vite)
+![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel)
 
-Currently, two official plugins are available:
+An academic and professional portfolio showcasing my work in **AI, Machine Learning, Geospatial Research**, and **Software Development**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live Website:** [abeera-portfolio-two.vercel.app](https://abeera-portfolio-two.vercel.app)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 About This Project
 
-## Expanding the Oxlint configuration
+This portfolio was designed and developed to highlight my academic journey, research projects, technical skills, and leadership experience as a final-year Computer Science student at COMSATS University Islamabad.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### ✨ Key Sections
+- **Hero & Introduction:** Academic identity and research interests.
+- **Skills & Education:** Technical expertise and academic profile.
+- **Research Case Studies:** AgriScope (GeoAI) and DevPulse AI (Applied ML).
+- **Technical Projects:** Full-stack AI applications and ML models.
+- **Experience & Leadership:** Professional roles and global programs.
+- **Verified Credentials:** Google, NASA, and NovaStackHub certificates with direct verification links.
+- **Contact:** Direct email and social links.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React 19, Vite, Tailwind CSS, Framer Motion |
+| **Icons & UI** | Lucide React, Custom SVG Icons |
+| **Deployment** | Vercel, GitHub |
+| **Design** | Clean Academic White Theme, Responsive Layout |
+
+---
+
+## 💻 Local Setup
+
+If you wish to run this project locally:
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/AbeeraEjaz/abeera-portfolio.git
+
+# 2. Navigate into the project
+cd abeera-portfolio
+
+# 3. Install dependencies
+npm install
+
+# 4. Run the development server
+npm run dev
