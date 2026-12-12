@@ -54,3 +54,6 @@ npm install
 
 # 4. Run the development server
 npm run dev
+👩‍💻 Author
+Abeera Ejaz
+Final-Year BS Computer Science Student | AI/ML & Geospatial Research Enthusiast
